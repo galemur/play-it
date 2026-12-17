@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: test-user-fake
+  description: Fake user for testing catalog registration
+spec:
+  profile:
+    displayName: Test User (Fake)
+    email: test.user@example.com
+  memberOf: []
